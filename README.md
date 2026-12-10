@@ -17,6 +17,9 @@ You and a friend each run your own copy of MGSV and play in the same world. You 
 
 ## Download
 
+> [!WARNING]
+> This is very unfinished and campaign progression is broken! Probably wont get around to finishing this until [Stranded Together](https://github.com/TrollTaylor/stranded-together) is finished 
+
 Get `DiamondDogsTogether-<version>.zip` from [Releases](https://github.com/TrollTaylor/diamond-dogs-together/releases). Both players need the **same version**.
 
 The launcher updates itself: when a new version is out, **Update now** downloads it, installs it and restarts Diamond Dogs Together.
