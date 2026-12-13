@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repo isn't being maintained. This repo https://github.com/Hound-Protocol/Joint-Operations is a better, more developed version of the same idea. 
+
 <p align="center">
   <img src="docs/readme/logo.png" alt="Diamond Dogs Together" width="280">
 </p>
@@ -16,10 +19,6 @@ You and a friend each run your own copy of MGSV and play in the same world. You 
 **What you can play today:** Mother Base and the Afghanistan and Africa free roam. Story missions, the hospital prologue, side ops and cutscenes are **not** co-op yet; see the [campaign roadmap](docs/CAMPAIGN-ROADMAP.md).
 
 ## Download
-
-> [!WARNING]
-> This is very unfinished and campaign progression is broken! Probably wont get around to finishing this until [Stranded Together](https://github.com/TrollTaylor/stranded-together) is finished 
-
 Get `DiamondDogsTogether-<version>.zip` from [Releases](https://github.com/TrollTaylor/diamond-dogs-together/releases). Both players need the **same version**.
 
 The launcher updates itself: when a new version is out, **Update now** downloads it, installs it and restarts Diamond Dogs Together.
